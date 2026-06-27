@@ -1,0 +1,171 @@
+/* ==========================================================================
+   AURON DIGITAL
+   Layout CSS
+   Versão: 1.0.0
+   ========================================================================== */
+
+/* ==========================================================
+   CONTAINER
+   ========================================================== */
+
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+}
+
+/* ==========================================================
+   MAIN
+   ========================================================== */
+
+main {
+    display: block;
+}
+
+/* ==========================================================
+   SECTIONS
+   ========================================================== */
+
+section {
+    padding: var(--space-9) 0;
+}
+
+/* ==========================================================
+   GRID
+   ========================================================== */
+
+.grid {
+    display: grid;
+    gap: var(--space-6);
+}
+
+.grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* ==========================================================
+   FLEX
+   ========================================================== */
+
+.flex {
+    display: flex;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================================
+   HEADER
+   ========================================================== */
+
+.site-header {
+    width: 100%;
+    min-height: var(--header-height);
+
+    display: flex;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+
+    z-index: var(--z-fixed);
+
+    background: rgba(255,255,255,.95);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: var(--shadow-sm);
+}
+
+/* ==========================================================
+   MAIN CONTENT
+   ========================================================== */
+
+.site-content {
+    min-height: calc(100vh - var(--header-height));
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+
+.site-footer {
+    padding: var(--space-8) 0;
+}
+
+/* ==========================================================
+   UTILITÁRIOS DE ESPAÇAMENTO
+   ========================================================== */
+
+.mt-1 { margin-top: var(--space-1); }
+.mt-2 { margin-top: var(--space-2); }
+.mt-3 { margin-top: var(--space-3); }
+.mt-4 { margin-top: var(--space-4); }
+.mt-5 { margin-top: var(--space-5); }
+.mt-6 { margin-top: var(--space-6); }
+
+.mb-1 { margin-bottom: var(--space-1); }
+.mb-2 { margin-bottom: var(--space-2); }
+.mb-3 { margin-bottom: var(--space-3); }
+.mb-4 { margin-bottom: var(--space-4); }
+.mb-5 { margin-bottom: var(--space-5); }
+.mb-6 { margin-bottom: var(--space-6); }
+
+/* ==========================================================
+   LARGURA
+   ========================================================== */
+
+.w-100 {
+    width: 100%;
+}
+
+/* ==========================================================
+   RESPONSIVIDADE ESTRUTURAL
+   ========================================================== */
+
+@media (max-width: 992px) {
+
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    section {
+        padding: var(--space-8) 0;
+    }
+
+    .container {
+        padding-left: var(--space-3);
+        padding-right: var(--space-3);
+    }
+
+}
