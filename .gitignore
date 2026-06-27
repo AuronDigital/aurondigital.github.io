@@ -1,0 +1,6 @@
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Pastas de configuração de editores de código
+.vscode/
