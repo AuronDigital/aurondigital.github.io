@@ -262,3 +262,154 @@
     margin-bottom: var(--space-4);
 
 }
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+
+.site-header {
+
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: var(--header-height);
+
+    background: rgba(255, 255, 255, .92);
+
+    backdrop-filter: blur(14px);
+
+    box-shadow: var(--shadow-sm);
+
+    z-index: var(--z-fixed);
+
+}
+
+.header-container {
+
+    height: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+/* ==========================================================================
+   LOGO
+   ========================================================================== */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: .75rem;
+
+    font-size: 1.4rem;
+
+    font-weight: 800;
+
+    color: var(--color-primary);
+
+}
+
+.logo img {
+
+    width: 42px;
+
+    height: 42px;
+
+}
+
+/* ==========================================================================
+   MENU
+   ========================================================================== */
+
+.main-nav ul {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 2rem;
+
+}
+
+.main-nav a {
+
+    position: relative;
+
+    font-weight: 600;
+
+    color: var(--color-gray-700);
+
+    transition: color var(--transition-normal);
+
+}
+
+.main-nav a:hover {
+
+    color: var(--color-secondary);
+
+}
+
+/* Linha inferior animada */
+
+.main-nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--color-secondary);
+
+    transition: width var(--transition-normal);
+
+}
+
+.main-nav a:hover::after {
+
+    width: 100%;
+
+}
+
+/* ==========================================================================
+   BOTÃO CTA
+   ========================================================================== */
+
+.header-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+
+}
+
+/* ==========================================================================
+   MENU MOBILE
+   ========================================================================== */
+
+.mobile-toggle {
+
+    display: none;
+
+    background: transparent;
+
+    font-size: 1.5rem;
+
+}
