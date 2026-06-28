@@ -1,11 +1,15 @@
 /* ==========================================================================
    AURON DIGITAL
    Header Component
-   Versão: 1.0.0
+   Versão: 2.0.0
+   Arquitetura: BEM
    ========================================================================== */
 
-.site-header {
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
 
+.header {
     position: sticky;
     top: 0;
     left: 0;
@@ -13,106 +17,109 @@
     width: 100%;
     height: var(--header-height);
 
-    background: rgba(255,255,255,.95);
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(16px);
 
-    backdrop-filter: blur(14px);
-
-    box-shadow: var(--shadow-sm);
+    border-bottom: 1px solid var(--color-gray-200);
 
     transition:
         background .3s ease,
-        height .3s ease,
-        box-shadow .3s ease;
+        box-shadow .3s ease,
+        height .3s ease;
 
     z-index: var(--z-fixed);
-
 }
 
-.site-header.scrolled {
-
+.header--scrolled {
     height: 72px;
-
     box-shadow: var(--shadow-md);
-
 }
 
-.header-container {
+/* ==========================================================================
+   CONTAINER
+   ========================================================================== */
 
-    height: 100%;
-
+.header__container {
     display: flex;
-
-    align-items: center;
-
     justify-content: space-between;
-
+    align-items: center;
+    height: 100%;
 }
 
-.logo {
+/* ==========================================================================
+   LOGO
+   ========================================================================== */
 
+.header__logo {
     display: flex;
-
     align-items: center;
-
     gap: 14px;
 
-    font-weight: 800;
-
-    color: var(--color-primary);
-
+    color: inherit;
 }
 
-.logo img {
-
-    width: 48px;
-
-    height: 48px;
-
+.header__logo:hover {
+    text-decoration: none;
 }
 
-.logo-text {
+.header__logo-icon {
+    width: 52px;
+    height: 52px;
 
+    flex-shrink: 0;
+
+    transition: transform .25s ease;
+}
+
+.header__logo:hover .header__logo-icon {
+    transform: rotate(-6deg) scale(1.05);
+}
+
+.header__brand {
     display: flex;
-
     flex-direction: column;
 
     line-height: 1;
-
 }
 
-.logo-title {
-
-    font-size: 1.65rem;
+.header__title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--color-primary);
 
     letter-spacing: .04em;
-
 }
 
-.logo-subtitle {
-
+.header__subtitle {
     margin-top: 4px;
 
     font-size: .72rem;
 
-    letter-spacing: .42rem;
+    font-weight: 600;
+
+    letter-spacing: .45rem;
 
     color: var(--color-secondary);
 
     text-transform: uppercase;
-
 }
 
-.main-nav ul {
+/* ==========================================================================
+   MENU
+   ========================================================================== */
 
+.header__nav {
+    margin-left: auto;
+}
+
+.header__menu {
     display: flex;
-
     align-items: center;
 
     gap: 2.5rem;
-
 }
 
-.main-nav a {
+.header__menu a {
 
     position: relative;
 
@@ -121,16 +128,15 @@
     color: var(--color-gray-700);
 
     transition: color .25s ease;
-
 }
 
-.main-nav a:hover {
+.header__menu a:hover {
 
     color: var(--color-secondary);
 
 }
 
-.main-nav a::after {
+.header__menu a::after {
 
     content: "";
 
@@ -150,14 +156,18 @@
 
 }
 
-.main-nav a:hover::after,
-.main-nav a.active::after {
+.header__menu a:hover::after,
+.header__menu a.active::after {
 
     width: 100%;
 
 }
 
-.header-actions {
+/* ==========================================================================
+   AÇÕES
+   ========================================================================== */
+
+.header__actions {
 
     display: flex;
 
@@ -165,20 +175,82 @@
 
     gap: 1rem;
 
+    margin-left: 2rem;
+
 }
 
-.mobile-toggle {
+/* ==========================================================================
+   BOTÃO MOBILE
+   ========================================================================== */
+
+.header__toggle {
 
     display: none;
 
-    cursor: pointer;
+    width: 46px;
+
+    height: 46px;
+
+    border-radius: var(--radius-md);
+
+    background: transparent;
+
+    border: 1px solid var(--color-gray-300);
+
+    font-size: 1.4rem;
+
+    transition: all .25s ease;
 
 }
 
-.mobile-toggle svg {
+.header__toggle:hover {
 
-    width: 28px;
+    background: var(--color-gray-100);
 
-    height: 28px;
+}
+
+/* ==========================================================================
+   RESPONSIVO
+   ========================================================================== */
+
+@media (max-width: 992px) {
+
+    .header__nav {
+
+        display: none;
+
+    }
+
+    .header__toggle {
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .header__title {
+
+        font-size: 1.35rem;
+
+    }
+
+    .header__subtitle {
+
+        letter-spacing: .30rem;
+
+    }
+
+    .header__actions .btn {
+
+        display: none;
+
+    }
 
 }
