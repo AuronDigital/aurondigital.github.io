@@ -1,0 +1,318 @@
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+
+.hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 7rem 0;
+
+    background:
+        radial-gradient(circle at top right,
+        rgba(37,99,235,.10),
+        transparent 35%),
+        linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f8fafc 100%);
+
+}
+
+/* ==========================================================================
+   CONTAINER
+   ========================================================================== */
+
+.hero__container {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 5rem;
+
+    align-items: center;
+
+}
+
+/* ==========================================================================
+   TEXTO
+   ========================================================================== */
+
+.hero__badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    padding:.55rem 1rem;
+
+    margin-bottom:1.5rem;
+
+    border-radius:999px;
+
+    background:#EFF6FF;
+
+    color:var(--color-secondary);
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+}
+
+.hero__title{
+
+    font-size:3.5rem;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    margin-bottom:2rem;
+
+    color:var(--color-primary);
+
+}
+
+.hero__description{
+
+    font-size:1.15rem;
+
+    color:var(--color-gray-600);
+
+    line-height:1.9;
+
+    margin-bottom:2.5rem;
+
+}
+
+/* ==========================================================================
+   BOTÕES
+   ========================================================================== */
+
+.hero__buttons{
+
+    display:flex;
+
+    gap:1rem;
+
+    margin-bottom:2.5rem;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================================================
+   FEATURES
+   ========================================================================== */
+
+.hero__features{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:1rem;
+
+}
+
+.hero__features li{
+
+    display:flex;
+
+    align-items:center;
+
+    font-weight:600;
+
+    color:var(--color-gray-700);
+
+}
+
+/* ==========================================================================
+   VISUAL
+   ========================================================================== */
+
+.hero__visual{
+
+    position:relative;
+
+    min-height:520px;
+
+}
+
+/* ==========================================================================
+   CARDS
+   ========================================================================== */
+
+.hero-card{
+
+    position:absolute;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:150px;
+
+    height:90px;
+
+    border-radius:18px;
+
+    background:#fff;
+
+    box-shadow:var(--shadow-lg);
+
+    font-weight:700;
+
+    color:var(--color-primary);
+
+    transition:.35s;
+
+}
+
+.hero-card:hover{
+
+    transform:
+        translateY(-10px)
+        scale(1.05);
+
+}
+
+/* ==========================================================================
+   POSIÇÕES
+   ========================================================================== */
+
+.hero-card--server{
+
+    top:0;
+
+    left:60px;
+
+}
+
+.hero-card--docker{
+
+    top:70px;
+
+    right:20px;
+
+}
+
+.hero-card--laravel{
+
+    top:170px;
+
+    left:0;
+
+}
+
+.hero-card--php{
+
+    top:250px;
+
+    right:80px;
+
+}
+
+.hero-card--api{
+
+    top:360px;
+
+    left:120px;
+
+}
+
+.hero-card--esp{
+
+    top:120px;
+
+    left:180px;
+
+}
+
+.hero-card--mysql{
+
+    bottom:20px;
+
+    left:20px;
+
+}
+
+.hero-card--nginx{
+
+    bottom:40px;
+
+    right:10px;
+
+}
+
+/* ==========================================================================
+   RESPONSIVO
+   ========================================================================== */
+
+@media(max-width:992px){
+
+.hero{
+
+padding:5rem 0;
+
+}
+
+.hero__container{
+
+grid-template-columns:1fr;
+
+}
+
+.hero__title{
+
+font-size:2.8rem;
+
+}
+
+.hero__visual{
+
+display:none;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero__title{
+
+font-size:2.2rem;
+
+}
+
+.hero__description{
+
+font-size:1rem;
+
+}
+
+.hero__features{
+
+grid-template-columns:1fr;
+
+}
+
+.hero__buttons{
+
+flex-direction:column;
+
+}
+
+.hero__buttons .btn{
+
+width:100%;
+
+}
+
+}
