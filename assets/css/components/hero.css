@@ -147,107 +147,88 @@
    CARDS
    ========================================================================== */
 
-.hero-card{
+/* ==========================================================
+   GRID DE TECNOLOGIAS
+========================================================== */
 
-    position:absolute;
+.tech-grid {
 
-    display:flex;
+    display: grid;
 
-    align-items:center;
+    grid-template-columns: repeat(2, 1fr);
 
-    justify-content:center;
-
-    width:150px;
-
-    height:90px;
-
-    border-radius:18px;
-
-    background:#fff;
-
-    box-shadow:var(--shadow-lg);
-
-    font-weight:700;
-
-    color:var(--color-primary);
-
-    transition:.35s;
+    gap: 1.5rem;
 
 }
 
-.hero-card:hover{
+.tech-card {
 
-    transform:
-        translateY(-10px)
-        scale(1.05);
+    background: #fff;
 
-}
+    border-radius: 18px;
 
-/* ==========================================================================
-   POSIÇÕES
-   ========================================================================== */
+    padding: 1.6rem;
 
-.hero-card--server{
+    box-shadow: var(--shadow-md);
 
-    top:0;
+    transition: all .3s ease;
 
-    left:60px;
+    border: 1px solid rgba(37,99,235,.08);
 
 }
 
-.hero-card--docker{
+.tech-card:hover {
 
-    top:70px;
+    transform: translateY(-8px);
 
-    right:20px;
-
-}
-
-.hero-card--laravel{
-
-    top:170px;
-
-    left:0;
+    box-shadow: var(--shadow-lg);
 
 }
 
-.hero-card--php{
+.tech-card__icon {
 
-    top:250px;
+    font-size: 2rem;
 
-    right:80px;
+    display: block;
 
-}
-
-.hero-card--api{
-
-    top:360px;
-
-    left:120px;
+    margin-bottom: 1rem;
 
 }
 
-.hero-card--esp{
+.tech-card h3 {
 
-    top:120px;
+    margin-bottom: .5rem;
 
-    left:180px;
-
-}
-
-.hero-card--mysql{
-
-    bottom:20px;
-
-    left:20px;
+    color: var(--color-primary);
 
 }
 
-.hero-card--nginx{
+.tech-card p {
 
-    bottom:40px;
+    color: var(--color-gray-600);
 
-    right:10px;
+    font-size: .95rem;
+
+}
+
+.tech-card--primary {
+
+    grid-column: span 2;
+
+    background: linear-gradient(
+        135deg,
+        #2563EB,
+        #06B6D4
+    );
+
+    color: white;
+
+}
+
+.tech-card--primary h3,
+.tech-card--primary p {
+
+    color: white;
 
 }
 
