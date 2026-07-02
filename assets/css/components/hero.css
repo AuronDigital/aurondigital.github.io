@@ -12,12 +12,11 @@
 
     background:
         radial-gradient(circle at top right,
-        rgba(37,99,235,.10),
-        transparent 35%),
-        linear-gradient(
-        180deg,
-        #ffffff 0%,
-        #f8fafc 100%);
+            rgba(37, 99, 235, .10),
+            transparent 35%),
+        linear-gradient(180deg,
+            #ffffff 0%,
+            #f8fafc 100%);
 
 }
 
@@ -41,51 +40,51 @@
    TEXTO
    ========================================================================== */
 
-.hero__badge{
+.hero__badge {
 
-    display:inline-flex;
+    display: inline-flex;
 
-    align-items:center;
+    align-items: center;
 
-    padding:.55rem 1rem;
+    padding: .55rem 1rem;
 
-    margin-bottom:1.5rem;
+    margin-bottom: 1.5rem;
 
-    border-radius:999px;
+    border-radius: 999px;
 
-    background:#EFF6FF;
+    background: #EFF6FF;
 
-    color:var(--color-secondary);
+    color: var(--color-secondary);
 
-    font-size:.85rem;
+    font-size: .85rem;
 
-    font-weight:600;
-
-}
-
-.hero__title{
-
-    font-size:3.5rem;
-
-    line-height:1.1;
-
-    font-weight:800;
-
-    margin-bottom:2rem;
-
-    color:var(--color-primary);
+    font-weight: 600;
 
 }
 
-.hero__description{
+.hero__title {
 
-    font-size:1.15rem;
+    font-size: 3.5rem;
 
-    color:var(--color-gray-600);
+    line-height: 1.1;
 
-    line-height:1.9;
+    font-weight: 800;
 
-    margin-bottom:2.5rem;
+    margin-bottom: 2rem;
+
+    color: var(--color-primary);
+
+}
+
+.hero__description {
+
+    font-size: 1.15rem;
+
+    color: var(--color-gray-600);
+
+    line-height: 1.9;
+
+    margin-bottom: 2.5rem;
 
 }
 
@@ -93,15 +92,15 @@
    BOTÕES
    ========================================================================== */
 
-.hero__buttons{
+.hero__buttons {
 
-    display:flex;
+    display: flex;
 
-    gap:1rem;
+    gap: 1rem;
 
-    margin-bottom:2.5rem;
+    margin-bottom: 2.5rem;
 
-    flex-wrap:wrap;
+    flex-wrap: wrap;
 
 }
 
@@ -109,25 +108,25 @@
    FEATURES
    ========================================================================== */
 
-.hero__features{
+.hero__features {
 
-    display:grid;
+    display: grid;
 
-    grid-template-columns:repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
 
-    gap:1rem;
+    gap: 1rem;
 
 }
 
-.hero__features li{
+.hero__features li {
 
-    display:flex;
+    display: flex;
 
-    align-items:center;
+    align-items: center;
 
-    font-weight:600;
+    font-weight: 600;
 
-    color:var(--color-gray-700);
+    color: var(--color-gray-700);
 
 }
 
@@ -135,11 +134,11 @@
    VISUAL
    ========================================================================== */
 
-.hero__visual{
+.hero__visual {
 
-    position:relative;
+    position: relative;
 
-    min-height:520px;
+    min-height: 520px;
 
 }
 
@@ -173,7 +172,37 @@
 
     transition: all .3s ease;
 
-    border: 1px solid rgba(37,99,235,.08);
+    border: 1px solid rgba(37, 99, 235, .08);
+
+}
+
+.tech-card__badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 32px;
+
+    padding: .45rem .8rem;
+
+    margin-bottom: 1rem;
+
+    border-radius: 999px;
+
+    background: rgba(37, 99, 235, .08);
+
+    color: var(--color-secondary);
+
+    font-size: .72rem;
+
+    font-weight: 700;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
 
 }
 
@@ -215,13 +244,21 @@
 
     grid-column: span 2;
 
-    background: linear-gradient(
-        135deg,
-        #2563EB,
-        #06B6D4
-    );
+    background: linear-gradient(135deg,
+            #2563EB,
+            #06B6D4);
 
     color: white;
+
+    padding: 2rem;
+
+}
+
+.tech-card--primary .tech-card__badge {
+
+    background: rgba(255, 255, 255, .18);
+
+    color: #ffffff;
 
 }
 
@@ -232,68 +269,125 @@
 
 }
 
+
+/* ==========================================================
+   HERO STATS
+========================================================== */
+
+.hero__stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 1.5rem;
+
+    margin-top: 4rem;
+
+    padding-top: 2rem;
+
+    border-top: 1px solid var(--color-gray-200);
+
+}
+
+.hero__stat {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: .5rem;
+
+}
+
+.hero__stat strong {
+
+    font-size: 1.8rem;
+
+    font-weight: 800;
+
+    color: var(--color-primary);
+
+}
+
+.hero__stat span {
+
+    color: var(--color-gray-600);
+
+    line-height: 1.6;
+
+}
+
+
+
 /* ==========================================================================
    RESPONSIVO
    ========================================================================== */
 
-@media(max-width:992px){
+@media(max-width:992px) {
 
-.hero{
+    .hero {
 
-padding:5rem 0;
+        padding: 5rem 0;
 
-}
+    }
 
-.hero__container{
+    .hero__container {
 
-grid-template-columns:1fr;
+        grid-template-columns: 1fr;
 
-}
+    }
 
-.hero__title{
+    .hero__title {
 
-font-size:2.8rem;
+        font-size: 2.8rem;
 
-}
+    }
 
-.hero__visual{
+    .hero__visual {
 
-display:none;
+        display: none;
 
-}
+    }
 
-}
+    .hero__stats {
 
-@media(max-width:576px){
+        grid-template-columns: 1fr;
 
-.hero__title{
-
-font-size:2.2rem;
+    }
 
 }
 
-.hero__description{
+@media(max-width:576px) {
 
-font-size:1rem;
+    .hero__title {
 
-}
+        font-size: 2.2rem;
 
-.hero__features{
+    }
 
-grid-template-columns:1fr;
+    .hero__description {
 
-}
+        font-size: 1rem;
 
-.hero__buttons{
+    }
 
-flex-direction:column;
+    .hero__features {
 
-}
+        grid-template-columns: 1fr;
 
-.hero__buttons .btn{
+    }
 
-width:100%;
+    .hero__buttons {
 
-}
+        flex-direction: column;
+
+    }
+
+    .hero__buttons .btn {
+
+        width: 100%;
+
+    }
 
 }
