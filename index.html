@@ -1,630 +1,303 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO -->
-    <title>Auron Digital | Desenvolvimento de Software e Soluções Tecnológicas</title>
-    <meta name="description" content="Auron Digital – desenvolvimento de software sob medida, aplicações web, infraestrutura Linux, automação e integração de sistemas.">
-    <meta name="author" content="Auron Digital">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0F172A">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Auron Digital | Sistemas web, sites e a Auron Shop – São Luís, MA</title>
+    <meta name="description" content="A Auron Digital desenvolve sistemas web sob medida, sites institucionais e landing pages, e é a criadora da Auron Shop, sistema para atacado e varejo. São Luís – MA, atendimento em todo o Brasil.">
+    <meta name="theme-color" content="#17181a">
     <link rel="canonical" href="https://aurondigital.github.io/">
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="Auron Digital">
-    <meta property="og:title" content="Auron Digital | Desenvolvimento de Software e Soluções Tecnológicas">
-    <meta property="og:description" content="Auron Digital – desenvolvimento de software sob medida, aplicações web, infraestrutura Linux, automação e integração de sistemas.">
+    <meta property="og:title" content="Auron Digital | Sistemas web, sites e a Auron Shop">
+    <meta property="og:description" content="Sistemas web sob medida, sites institucionais, landing pages e a Auron Shop, sistema para atacado e varejo.">
     <meta property="og:url" content="https://aurondigital.github.io/">
-    <meta property="og:image" content="https://aurondigital.github.io/assets/img/og-image.png">
+    <meta property="og:image" content="https://aurondigital.github.io/assets/img/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-
-    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Auron Digital | Desenvolvimento de Software e Soluções Tecnológicas">
-    <meta name="twitter:description" content="Auron Digital – desenvolvimento de software sob medida, aplicações web, infraestrutura Linux, automação e integração de sistemas.">
-    <meta name="twitter:image" content="https://aurondigital.github.io/assets/img/og-image.png">
 
-    <!-- Favicon / PWA -->
-    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="manifest.json">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/reset.css">
-    <link rel="stylesheet" href="assets/css/variables.css">
-    <link rel="stylesheet" href="assets/css/typography.css">
-    <link rel="stylesheet" href="assets/css/layout.css">
-    <link rel="stylesheet" href="assets/css/components.css">
-    <link rel="stylesheet" href="assets/css/components/header.css">
-    <link rel="stylesheet" href="assets/css/components/hero.css">
-    <link rel="stylesheet" href="assets/css/components/about.css">
-    <link rel="stylesheet" href="assets/css/components/solutions.css">
-    <link rel="stylesheet" href="assets/css/components/page.css">
-    <link rel="stylesheet" href="assets/css/components/footer.css">
-    <link rel="stylesheet" href="assets/css/utilities.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
-
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Auron Digital",
+        "url": "https://www.aurondigital.com.br/",
+        "logo": "https://aurondigital.github.io/assets/img/auron-digital-logo-escuro.webp",
+        "image": "https://aurondigital.github.io/assets/img/og-image.jpg",
+        "description": "Desenvolvimento de sistemas web sob medida, sites institucionais e landing pages. Criadora da Auron Shop.",
+        "email": "contato@aurondigital.com.br",
+        "telephone": "+55-98-98781-9486",
+        "address": { "@type": "PostalAddress", "addressLocality": "São Luís", "addressRegion": "MA", "addressCountry": "BR" },
+        "areaServed": [{ "@type": "State", "name": "Maranhão" }, { "@type": "Country", "name": "Brasil" }],
+        "sameAs": ["https://github.com/AuronDigital", "https://www.aurondigital.com.br/"]
+    }
+    </script>
 </head>
-
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- ==========================================================
-         Header
-         ========================================================== -->
-
-    <header class="header" id="header">
-
-        <div class="container">
-
-            <div class="header__container">
-
-                <a href="index.html" class="header__logo" aria-label="Página inicial da Auron Digital">
-
-                    <svg class="header__logo-icon" width="52" height="52" viewBox="0 0 100 100"
-                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <defs>
-                            <linearGradient id="auronGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#2563EB" />
-                                <stop offset="100%" stop-color="#06B6D4" />
-                            </linearGradient>
-                        </defs>
-                        <polygon points="50,8 88,88 72,88 61,64 39,64 28,88 12,88" fill="url(#auronGradient)" />
-                        <polygon points="50,28 60,50 40,50" fill="#FFFFFF" />
-                    </svg>
-
-                    <span class="header__brand">
-                        <span class="header__title">AURON</span>
-                        <span class="header__subtitle">DIGITAL</span>
-                    </span>
-
-                </a>
-
-                <nav class="header__nav" id="menu-principal" aria-label="Menu principal">
-
-                    <ul class="header__menu">
-                        <li><a href="index.html" class="active" aria-current="page">Início</a></li>
-                        <li><a href="empresa.html">Empresa</a></li>
-                        <li><a href="solucoes.html">Soluções</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
-
-                </nav>
-
-                <div class="header__actions">
-
-                    <a href="contato.html" class="btn btn-primary">Solicitar Orçamento</a>
-
-                    <button class="header__toggle" aria-label="Abrir menu" aria-controls="menu-principal"
-                        aria-expanded="false">☰</button>
-
-                </div>
-
-            </div>
-
+    <header class="topo">
+        <div class="container topo__barra">
+            <a class="topo__marca" href="./" aria-label="Auron Digital, página inicial">
+                <img src="assets/img/auron-digital-simbolo.webp" alt="" width="42" height="42">
+                <span class="topo__nome">AURON<br><span>DIGITAL</span></span>
+            </a>
+            <button class="menu__botao" type="button" aria-label="Abrir menu" aria-controls="menu-principal" aria-expanded="false">☰</button>
+            <nav class="menu" id="menu-principal" aria-label="Menu principal">
+                <a href="#servicos">Serviços</a>
+                <a href="auron-shop.html">Auron Shop</a>
+                <a href="#como-trabalhamos">Como trabalhamos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#duvidas">Dúvidas</a>
+                <a class="botao botao--ouro" href="#contato">Pedir orçamento</a>
+            </nav>
         </div>
-
     </header>
 
-    <!-- ==========================================================
-         Conteúdo Principal
-         ========================================================== -->
-
-    <main class="site-content">
-
-        <!-- ==========================================================
-         HERO
-    =========================================================== -->
-
+    <main id="conteudo">
         <section class="hero">
+            <div class="container hero__grade">
+                <div>
+                    <span class="selo">Software · Sites · Auron Shop</span>
+                    <h1>Sistemas web feitos para o <span>jeito que sua empresa trabalha</span></h1>
+                    <p class="hero__texto">Desenvolvemos sistemas sob medida, sites institucionais e landing pages, do levantamento do processo até o site no ar. E damos suporte depois da entrega.</p>
+                    <div class="hero__acoes">
+                        <a class="botao botao--ouro" href="#contato">Pedir um orçamento</a>
+                        <a class="botao botao--contorno" href="auron-shop.html">Conhecer a Auron Shop</a>
+                    </div>
+                    <ul class="hero__fatos">
+                        <li>Você fala com quem desenvolve</li>
+                        <li>Auron Shop em funcionamento</li>
+                        <li>São Luís – MA, atendimento em todo o Brasil</li>
+                    </ul>
+                </div>
+                <img class="hero__logo" src="assets/img/auron-digital-logo-escuro.webp" alt="Logo da Auron Digital" width="600" height="410">
+            </div>
+        </section>
 
+        <section class="secao secao--escura" id="servicos">
             <div class="container">
-
-                <div class="hero__container">
-
-                    <!-- Texto -->
-
-                    <div class="hero__content">
-
-                        <span class="hero__badge">
-
-                            Soluções Inteligentes para Empresas
-
-                        </span>
-
-                        <h1 class="hero__title">
-
-                            Desenvolvemos soluções digitais que transformam processos em resultados.
-
-                        </h1>
-
-                        <p class="hero__description">
-
-                            A Auron Digital desenvolve aplicações web, infraestrutura Linux, automação e integração de
-                            sistemas utilizando tecnologias modernas, arquitetura escalável e foco na qualidade do
-                            software.
-
-                        </p>
-
-                        <div class="hero__buttons">
-
-                            <a href="contato.html" class="btn btn-primary">
-
-                                Solicitar Orçamento
-
-                            </a>
-
-                            <a href="solucoes.html" class="btn btn-outline">
-
-                                Conheça as Soluções
-
-                            </a>
-
-                        </div>
-
-                        <ul class="hero__features">
-
-                            <li>✔ Desenvolvimento sob medida</li>
-
-                            <li>✔ Infraestrutura Linux</li>
-
-                            <li>✔ Automação e Integração</li>
-
-                            <li>✔ Código limpo e escalável</li>
-
+                <div class="secao__topo">
+                    <span class="selo">Serviços</span>
+                    <h2>O que a gente constrói</h2>
+                    <p>Três tipos de projeto, cada um com um objetivo diferente. Se você ainda não sabe qual precisa, a primeira conversa serve para isso.</p>
+                </div>
+                <div class="grade grade--3">
+                    <article class="cartao">
+                        <div class="cartao__icone" aria-hidden="true">⚙</div>
+                        <h3>Sistemas web sob medida</h3>
+                        <p>Para quem ainda controla tudo em planilha, papel ou num sistema que não se encaixa no processo da empresa.</p>
+                        <ul>
+                            <li>Cadastros, agendas, ordens de serviço e estoque</li>
+                            <li>Painel com os números que importam</li>
+                            <li>Relatórios em PDF e planilha</li>
                         </ul>
-
-                    </div>
-
-                    <!-- Ilustração -->
-
-                    <div class="hero__visual">
-
-                        <div class="tech-grid">
-
-                            <div class="tech-card tech-card--primary">
-                                <span class="tech-card__badge">INFRA</span>
-                                <h3>Ubuntu Server</h3>
-                                <p>Hospedagem, serviços, segurança e base para aplicações web e APIs.</p>
-                            </div>
-
-                            <div class="tech-card">
-                                <span class="tech-card__badge">DEVOPS</span>
-                                <h3>Docker</h3>
-                            </div>
-
-                            <div class="tech-card">
-                                <span class="tech-card__badge">BACK-END</span>
-                                <h3>Laravel</h3>
-                            </div>
-
-                            <div class="tech-card">
-                                <span class="tech-card__badge">BACK-END</span>
-                                <h3>PHP</h3>
-                            </div>
-
-                            <div class="tech-card">
-                                <span class="tech-card__badge">INTEGRAÇÃO</span>
-                                <h3>REST API</h3>
-                            </div>
-
-                            <div class="tech-card">
-                                <span class="tech-card__badge">AUTOMAÇÃO</span>
-                                <h3>ESP32</h3>
-                            </div>
-
-                            <div class="tech-card">
-                                <span class="tech-card__badge">DADOS</span>
-                                <h3>MySQL</h3>
-                            </div>
-
-                            <div class="tech-card">
-                                <span class="tech-card__badge">WEB SERVER</span>
-                                <h3>Nginx</h3>
-                            </div>
-
-                        </div>
-
-                    </div>
-
+                        <p class="cartao__nota">Indicado para empresas de serviço, clínicas, comércio e equipes de campo.</p>
+                        <a class="cartao__link" href="#contato" data-assunto="Sistema web sob medida">Orçar um sistema →</a>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao__icone" aria-hidden="true">◧</div>
+                        <h3>Sites institucionais</h3>
+                        <p>O endereço da sua empresa na internet: quem vocês são, o que fazem e como falar com vocês.</p>
+                        <ul>
+                            <li>Layout próprio, pensado primeiro para o celular</li>
+                            <li>WhatsApp e formulário de contato</li>
+                            <li>Preparado para aparecer no Google</li>
+                        </ul>
+                        <p class="cartao__nota">Indicado para empresas que querem passar confiança antes do primeiro contato.</p>
+                        <a class="cartao__link" href="#contato" data-assunto="Site institucional">Orçar um site →</a>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao__icone" aria-hidden="true">➚</div>
+                        <h3>Landing pages</h3>
+                        <p>Uma página com um único objetivo: transformar quem chega de um anúncio ou post em contato, venda ou inscrição.</p>
+                        <ul>
+                            <li>Texto e estrutura focados em uma ação</li>
+                            <li>Carregamento rápido no 4G</li>
+                            <li>Meta Pixel e Google Analytics</li>
+                        </ul>
+                        <p class="cartao__nota">Indicado para lançamentos, campanhas, eventos e captação de clientes.</p>
+                        <a class="cartao__link" href="#contato" data-assunto="Landing page">Orçar uma landing page →</a>
+                    </article>
                 </div>
-
             </div>
-
-            <div class="container">
-
-            <div class="hero__stats">
-
-                <div class="hero__stat">
-                    <strong>18+</strong>
-                    <span>Anos de experiência em tecnologia</span>
-                </div>
-
-                <div class="hero__stat">
-                    <strong>3 pilares</strong>
-                    <span>Software, infraestrutura e automação</span>
-                </div>
-
-                <div class="hero__stat">
-                    <strong>Foco total</strong>
-                    <span>Qualidade, escalabilidade e integração</span>
-                </div>
-
-            </div>
-
-            </div>
-
         </section>
 
-        <!-- ==========================================================
-         ABOUT / QUEM SOMOS
-    =========================================================== -->
-
-        <section class="about" id="sobre">
-
-            <div class="container">
-
-                <div class="about__container">
-
-                    <!-- Conteúdo principal -->
-
-                    <div class="about__content">
-
-                        <span class="section-badge">
-
-                            Sobre a Auron Digital
-
-                        </span>
-
-                        <h2 class="about__title">
-
-                            Tecnologia aplicada com visão prática, arquitetura sólida e foco em resultado.
-
-                        </h2>
-
-                        <p class="about__description">
-
-                            A Auron Digital nasce com a proposta de desenvolver soluções tecnológicas que resolvam
-                            problemas reais de operação, gestão e integração. Atuamos na criação de aplicações web,
-                            infraestrutura Linux, automação de processos e comunicação entre sistemas, sempre com foco
-                            em confiabilidade, desempenho e evolução contínua.
-
-                        </p>
-
-                        <p class="about__description">
-
-                            Nossa abordagem une desenvolvimento de software, organização da infraestrutura e
-                            conhecimento de campo em ambientes corporativos. Isso permite construir soluções mais
-                            completas, capazes de conectar sistemas, equipamentos, processos e pessoas em uma mesma
-                            estratégia digital.
-
-                        </p>
-
+        <section class="secao" id="auron-shop">
+            <div class="container produto">
+                <img class="produto__logo" src="assets/img/auron-shop-logo.webp" alt="Logo da Auron Shop, SaaS atacado e varejo" width="600" height="437" loading="lazy">
+                <div>
+                    <span class="selo">Produto próprio · em funcionamento</span>
+                    <h2>Auron Shop™</h2>
+                    <p>Nosso primeiro produto: um sistema completo para quem vende no atacado e no varejo, com lojas, estoque, vendas e cobranças num painel só.</p>
+                    <div class="produto__recursos">
+                        <div><strong>PDV no balcão</strong><span>Leitor de código de barras, caixa e cupom</span></div>
+                        <div><strong>Várias lojas</strong><span>Estoque por loja e centro de distribuição</span></div>
+                        <div><strong>Vendas na rota</strong><span>Pedidos dos representantes pelo celular</span></div>
+                        <div><strong>Boleto e Pix</strong><span>Cobranças e acompanhamento dos recebimentos</span></div>
                     </div>
-
-                    <!-- Cards de pilares -->
-
-                    <div class="about__highlights">
-
-                        <article class="about-card">
-
-                            <span class="about-card__number">
-
-                                01
-
-                            </span>
-
-                            <h3 class="about-card__title">
-
-                                Desenvolvimento Web
-
-                            </h3>
-
-                            <p class="about-card__text">
-
-                                Aplicações web, painéis administrativos, APIs, sistemas internos e soluções sob medida
-                                com foco em manutenção, escalabilidade e clareza arquitetural.
-
-                            </p>
-
-                        </article>
-
-                        <article class="about-card">
-
-                            <span class="about-card__number">
-
-                                02
-
-                            </span>
-
-                            <h3 class="about-card__title">
-
-                                Infraestrutura Linux
-
-                            </h3>
-
-                            <p class="about-card__text">
-
-                                Estruturação de servidores Ubuntu, serviços web, segurança, deploy, monitoramento e
-                                ambientes preparados para hospedar aplicações de forma estável e segura.
-
-                            </p>
-
-                        </article>
-
-                        <article class="about-card">
-
-                            <span class="about-card__number">
-
-                                03
-
-                            </span>
-
-                            <h3 class="about-card__title">
-
-                                Automação e Integração
-
-                            </h3>
-
-                            <p class="about-card__text">
-
-                                Integração com equipamentos, leitores, balanças, catracas, APIs, WebSockets e fluxos
-                                operacionais que exigem troca de dados entre sistemas e dispositivos.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
+                    <a class="botao botao--ouro" href="auron-shop.html">Ver tudo o que a Auron Shop faz</a>
                 </div>
-
             </div>
-
         </section>
 
-            <!-- ==========================================================
-         SOLUÇÕES
-    =========================================================== -->
-
-    <section class="solutions" id="solucoes">
-
-        <div class="container">
-
-            <div class="solutions__header">
-
-                <span class="section-badge">
-
-                    Soluções
-
-                </span>
-
-                <h2 class="solutions__title">
-
-                    Soluções digitais para operação, gestão, infraestrutura e integração de sistemas.
-
-                </h2>
-
-                <p class="solutions__description">
-
-                    A Auron Digital atua em diferentes frentes da tecnologia para desenvolver aplicações, estruturar ambientes, integrar sistemas e automatizar processos. O objetivo é entregar soluções confiáveis, sustentáveis e alinhadas à realidade operacional de cada projeto.
-                </p>
-
+        <section class="secao secao--escura" id="como-trabalhamos">
+            <div class="container">
+                <div class="secao__topo">
+                    <span class="selo">Como trabalhamos</span>
+                    <h2>Sem surpresa no prazo nem no valor</h2>
+                    <p>Você acompanha cada etapa e aprova antes de seguirmos para a próxima.</p>
+                </div>
+                <div class="grade grade--4">
+                    <article class="cartao">
+                        <div class="etapa__numero">ETAPA 1</div>
+                        <h3>Conversa</h3>
+                        <p>Entendemos o seu negócio, o problema e o que precisa ficar pronto primeiro.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="etapa__numero">ETAPA 2</div>
+                        <h3>Proposta</h3>
+                        <p>Escopo por escrito, com prazo e valor fechados. Você sabe exatamente o que vai receber.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="etapa__numero">ETAPA 3</div>
+                        <h3>Construção</h3>
+                        <p>Entregas parciais para você testar e pedir ajustes enquanto o projeto anda.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="etapa__numero">ETAPA 4</div>
+                        <h3>No ar e suporte</h3>
+                        <p>Publicamos, treinamos sua equipe e seguimos disponíveis para manutenção.</p>
+                    </article>
+                </div>
             </div>
+        </section>
 
-            <div class="solutions__grid">
-
-                <!-- Card 01 -->
-                <article class="solution-card">
-
-                    <div class="solution-card__icon" aria-hidden="true">
-
-                        DEV
-
-                    </div>
-
-                    <h3 class="solution-card__title">
-
-                        Desenvolvimento Web
-
-                    </h3>
-
-                    <p class="solution-card__text">
-
-                        Criação de sistemas web, painéis administrativos, landing pages, APIs e aplicações sob medida com foco em desempenho, organização do código e evolução contínua da solução.
-
-                    </p>
-
-                    <ul class="solution-card__list">
-
-                        <li>Sistemas internos e painéis administrativos</li>
-                        <li>Aplicações web sob medida</li>
-                        <li>APIs REST e integrações</li>
-                        <li>Estruturação de projetos em PHP e Laravel</li>
-
+        <section class="secao" id="sobre">
+            <div class="container sobre">
+                <div>
+                    <span class="selo">Quem está por trás</span>
+                    <h2>Desenvolvimento web feito em São Luís, no Maranhão</h2>
+                    <p>A Auron Digital nasceu da experiência do fundador em infraestrutura de TI (redes, suporte e servidores) antes de migrar para o desenvolvimento web full-stack. Isso faz diferença: a gente entende não só a tela que o usuário vê, mas também o servidor, a rede e a operação do dia a dia que fazem o sistema funcionar.</p>
+                    <p>Também integramos sistemas a equipamentos, com automação em ESP32 e Arduino, quando o projeto pede.</p>
+                    <ul class="tecnologias" aria-label="Tecnologias">
+                        <li>PHP</li>
+                        <li>Laravel</li>
+                        <li>JavaScript</li>
+                        <li>MariaDB / MySQL</li>
+                        <li>HTML e CSS</li>
+                        <li>Linux e Nginx</li>
+                        <li>ESP32 / IoT</li>
                     </ul>
-
-                </article>
-
-                <!-- Card 02 -->
-                <article class="solution-card">
-
-                    <div class="solution-card__icon" aria-hidden="true">
-
-                        LNX
-
-                    </div>
-
-                    <h3 class="solution-card__title">
-
-                        Infraestrutura Linux
-
-                    </h3>
-
-                    <p class="solution-card__text">
-
-                        Configuração e organização de ambientes Linux para hospedagem de aplicações, serviços web, segurança, deploy, monitoramento e manutenção de servidores.
-
-                    </p>
-
-                    <ul class="solution-card__list">
-
-                        <li>Ubuntu Server para aplicações web</li>
-                        <li>Nginx, Apache e serviços de apoio</li>
-                        <li>Deploy e organização de ambientes</li>
-                        <li>Boas práticas de segurança e manutenção</li>
-
-                    </ul>
-
-                </article>
-
-                <!-- Card 03 -->
-                <article class="solution-card">
-
-                    <div class="solution-card__icon" aria-hidden="true">
-
-                        IOT
-
-                    </div>
-
-                    <h3 class="solution-card__title">
-
-                        Automação e Dispositivos
-
-                    </h3>
-
-                    <p class="solution-card__text">
-
-                        Desenvolvimento de soluções que conectam software a equipamentos, sensores e dispositivos para automatizar rotinas, capturar dados e integrar operações do ambiente físico ao sistema.
-
-                    </p>
-
-                    <ul class="solution-card__list">
-
-                        <li>Projetos com ESP32 e microcontroladores</li>
-                        <li>Leitura de dados de equipamentos</li>
-                        <li>Integração com balanças, leitores e catracas</li>
-                        <li>Fluxos operacionais com comunicação serial, TCP/IP e WebSocket</li>
-
-                    </ul>
-
-                </article>
-
-                <!-- Card 04 -->
-                <article class="solution-card">
-
-                    <div class="solution-card__icon" aria-hidden="true">
-
-                        API
-
-                    </div>
-
-                    <h3 class="solution-card__title">
-
-                        Integrações de Sistemas
-
-                    </h3>
-
-                    <p class="solution-card__text">
-
-                        Integração entre aplicações, bancos de dados, APIs, dispositivos e serviços externos para criar fluxos consistentes de troca de informação e reduzir retrabalho operacional.
-
-                    </p>
-
-                    <ul class="solution-card__list">
-
-                        <li>Integração entre sistemas internos e externos</li>
-                        <li>Consumo e publicação de APIs</li>
-                        <li>Sincronização de dados entre plataformas</li>
-                        <li>Automação de processos e comunicação entre serviços</li>
-
-                    </ul>
-
-                </article>
-
+                </div>
+                <div class="diferenciais">
+                    <article class="cartao">
+                        <h3>Atendimento direto</h3>
+                        <p>Você fala com quem desenvolve, sem intermediário.</p>
+                    </article>
+                    <article class="cartao">
+                        <h3>Produto próprio em uso</h3>
+                        <p>A Auron Shop roda no dia a dia de empresas. O mesmo cuidado vai para o seu projeto.</p>
+                    </article>
+                    <article class="cartao">
+                        <h3>Suporte local</h3>
+                        <p>Estamos em São Luís e podemos ir até você quando for preciso.</p>
+                    </article>
+                </div>
             </div>
+        </section>
 
-        </div>
+        <section class="secao secao--escura" id="duvidas">
+            <div class="container">
+                <div class="secao__topo">
+                    <span class="selo">Dúvidas</span>
+                    <h2>Perguntas frequentes</h2>
+                </div>
+                <div class="duvidas">
+                    <details>
+                        <summary>Quanto custa um projeto?</summary>
+                        <p>Depende do que precisa ser feito. Depois da primeira conversa, enviamos uma proposta por escrito com escopo, prazo e valor fechados.</p>
+                    </details>
+                    <details>
+                        <summary>Quanto tempo leva?</summary>
+                        <p>Uma landing page costuma ficar pronta bem antes de um sistema completo. O prazo de cada projeto vai na proposta, e você acompanha as entregas parciais durante a construção.</p>
+                    </details>
+                    <details>
+                        <summary>Vocês cuidam da hospedagem e do domínio?</summary>
+                        <p>Sim. Podemos publicar o site na hospedagem que você já usa ou ajudar a contratar uma, e configurar o domínio.</p>
+                    </details>
+                    <details>
+                        <summary>Depois de pronto, consigo fazer mudanças?</summary>
+                        <p>Sim. Seguimos disponíveis para manutenção e ajustes depois da entrega, e treinamos sua equipe para usar o que foi construído.</p>
+                    </details>
+                    <details>
+                        <summary>Atendem empresas fora de São Luís?</summary>
+                        <p>Sim. Estamos em São Luís, mas atendemos empresas de todo o Maranhão e de outros estados a distância.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
 
-    </section>
-
-
-
+        <section class="secao" id="contato">
+            <div class="container contato">
+                <div>
+                    <span class="selo">Contato</span>
+                    <h2>Vamos conversar sobre o seu projeto</h2>
+                    <p>Conte em poucas linhas o que você precisa. A mensagem abre direto no nosso WhatsApp, já preenchida.</p>
+                    <ul class="contato__canais">
+                        <li><span>WhatsApp</span><a href="https://wa.me/5598987819486" target="_blank" rel="noopener">(98) 98781-9486</a></li>
+                        <li><span>E-mail</span><a href="mailto:contato@aurondigital.com.br">contato@aurondigital.com.br</a></li>
+                        <li><span>Site oficial</span><a href="https://www.aurondigital.com.br/">www.aurondigital.com.br</a></li>
+                        <li><span>Localização</span><strong>São Luís – MA · atendimento em todo o Brasil</strong></li>
+                    </ul>
+                </div>
+                <form class="formulario" id="formulario-contato">
+                    <div class="formulario__dupla">
+                        <label>Seu nome<input name="nome" autocomplete="name" required></label>
+                        <label>Empresa<input name="empresa" autocomplete="organization"></label>
+                    </div>
+                    <label>O que você precisa?
+                        <select name="assunto" id="assunto">
+                            <option>Sistema web sob medida</option>
+                            <option>Site institucional</option>
+                            <option>Landing page</option>
+                            <option>Auron Shop</option>
+                            <option>Ainda não sei</option>
+                        </select>
+                    </label>
+                    <label>Conte um pouco sobre o projeto<textarea name="mensagem" rows="4"></textarea></label>
+                    <button class="botao botao--ouro" type="submit">Enviar pelo WhatsApp</button>
+                    <p class="formulario__aviso">Seus dados vão direto para a conversa no WhatsApp; este site não os armazena nem usa cookies.</p>
+                </form>
+            </div>
+        </section>
     </main>
 
-    <!-- ==========================================================
-         Rodapé
-         ========================================================== -->
-
-    <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer__grid">
-
-                <div>
-                    <a href="index.html" class="footer__brand" aria-label="Auron Digital">
-                        <svg viewBox="0 0 100 100" aria-hidden="true">
-                            <polygon points="50,8 88,88 72,88 61,64 39,64 28,88 12,88" fill="#2563EB" />
-                            <polygon points="50,28 60,50 40,50" fill="#FFFFFF" />
-                        </svg>
-                        AURON DIGITAL
-                    </a>
-                    <p class="footer__text">Desenvolvimento de software, infraestrutura Linux, automação e
-                        integração de sistemas. São Luís – MA, Brasil.</p>
-                </div>
-
-                <div>
-                    <h2 class="footer__heading">Navegação</h2>
-                    <ul class="footer__links">
-                        <li><a href="empresa.html">Empresa</a></li>
-                        <li><a href="solucoes.html">Soluções</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h2 class="footer__heading">Conecte-se</h2>
-                    <ul class="footer__links">
-                        <li><a href="https://github.com/AuronDigital" target="_blank" rel="noopener">GitHub</a></li>
-                        <li><a href="contato.html">Solicitar orçamento</a></li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="footer__bottom">
-                <span>© 2026 Auron Digital. Todos os direitos reservados.</span>
-                <span>Feito com HTML, CSS e JavaScript.</span>
-            </div>
-
+    <footer class="rodape">
+        <div class="container rodape__barra">
+            <p>© <span data-ano>2026</span> Auron Digital™ · São Luís, MA · Criadora da Auron Shop™</p>
+            <nav aria-label="Rodapé">
+                <a href="#servicos">Serviços</a>
+                <a href="auron-shop.html">Auron Shop</a>
+                <a href="#contato">Contato</a>
+                <a href="https://github.com/AuronDigital">GitHub</a>
+            </nav>
         </div>
-
     </footer>
 
-    <!-- ==========================================================
-         JavaScript
-         ========================================================== -->
-
-    <script src="assets/js/components/header.js"></script>
-    <script src="assets/js/components/menu.js"></script>
-    <script src="assets/js/components/scroll.js"></script>
-    <script src="assets/js/main.js"></script>
-
+    <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>

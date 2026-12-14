@@ -1,15 +1,14 @@
 {
   "name": "Auron Digital",
-  "short_name": "Auron",
-  "description": "Desenvolvimento de software, infraestrutura Linux, automação e integração de sistemas.",
+  "short_name": "Auron Digital",
+  "description": "Sistemas web sob medida, sites institucionais, landing pages e a Auron Shop.",
   "lang": "pt-BR",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#0F172A",
+  "background_color": "#17181a",
+  "theme_color": "#17181a",
   "icons": [
     { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
