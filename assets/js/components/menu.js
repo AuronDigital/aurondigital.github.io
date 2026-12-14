@@ -12,19 +12,42 @@ const Menu = (() => {
 
     function init() {
 
-        if (!toggle) return;
+        if (!toggle || !nav) return;
 
-        toggle.addEventListener("click", toggleMenu);
+        toggle.addEventListener("click", () => setOpen(!isOpen()));
+
+        // Fecha ao clicar em um link ou pressionar Esc
+        nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => setOpen(false)));
+
+        document.addEventListener("keydown", e => {
+
+            if (e.key === "Escape" && isOpen()) {
+
+                setOpen(false);
+
+                toggle.focus();
+
+            }
+
+        });
 
     }
 
-    function toggleMenu() {
+    function isOpen() {
 
-        nav.classList.toggle("header__nav--open");
+        return nav.classList.contains("header__nav--open");
 
-        const expanded = toggle.getAttribute("aria-expanded") === "true";
+    }
 
-        toggle.setAttribute("aria-expanded", !expanded);
+    function setOpen(open) {
+
+        nav.classList.toggle("header__nav--open", open);
+
+        toggle.setAttribute("aria-expanded", String(open));
+
+        toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+
+        toggle.textContent = open ? "✕" : "☰";
 
     }
 
