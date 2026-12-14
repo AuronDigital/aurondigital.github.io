@@ -2,7 +2,7 @@
 
 ## Auron Digital
 
-Versão 1.0
+Versão 2.0
 
 ---
 
@@ -16,15 +16,10 @@ Esta estrutura deverá ser mantida durante toda a evolução do projeto.
 
 # Navegação Principal
 
-Home
+Início · Empresa · Soluções · Blog · Contato
 
-Empresa
-
-Soluções
-
-Blog
-
-Contato
+O site comercial (serviços, Auron Shop, orçamento) é o aurondigital.com.br.
+Este portal aprofunda o lado técnico e não repete o conteúdo de lá.
 
 ---
 

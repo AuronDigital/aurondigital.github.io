@@ -2,7 +2,7 @@
 
 ## Auron Digital
 
-Versão: 1.0.0
+Versão: 2.0.0
 
 ---
 
@@ -18,46 +18,31 @@ Todos os arquivos deverão seguir estas convenções.
 
 ```text
 /
-│
 ├── assets/
 │   ├── css/
+│   │   ├── main.css      Design system (mesmo do aurondigital.com.br)
+│   │   └── portal.css    Componentes exclusivos do portal
 │   ├── js/
-│   ├── img/
-│   ├── icons/
-│   └── fonts/
-│
-├── blog/
-│
+│   │   ├── main.js       Tema, menu, formulário → WhatsApp
+│   │   ├── effects.js    Efeitos ao rolar
+│   │   └── hero.js       Placa de circuito animada (só no início)
+│   ├── img/marca/        Logos
+│   ├── img/og/           Imagem de compartilhamento
+│   └── favicon/
 ├── docs/
-│
-├── index.html
-├── empresa.html
-├── solucoes.html
-├── blog.html
-├── contato.html
-│
+├── index.html, empresa.html, solucoes.html, blog.html, contato.html, 404.html
 ├── robots.txt
 ├── sitemap.xml
-└── manifest.json
+└── site.webmanifest
 ```
 
 ---
 
 # Organização do CSS
 
-Os arquivos CSS possuem responsabilidades específicas.
-
-| Arquivo | Responsabilidade |
-|----------|------------------|
-| reset.css | Reset global |
-| variables.css | Variáveis do projeto |
-| typography.css | Tipografia |
-| layout.css | Estrutura do layout |
-| components.css | Componentes reutilizáveis |
-| utilities.css | Classes utilitárias |
-| responsive.css | Ajustes responsivos globais |
-
-Nunca adicionar estilos em arquivos incorretos.
+- `main.css` é copiado do repositório `site-aurondigital` e **não deve ser editado aqui**. Quando ele mudar lá, copie a nova versão.
+- Tudo o que for exclusivo do portal vai em `portal.css`, usando os tokens do `main.css` (`--grafite`, `--dourado`, `--fs-*` etc.).
+- Ao alterar CSS ou JS, aumente o número de versão (`?v=`) nas páginas HTML.
 
 ---
 
@@ -173,17 +158,7 @@ Todas as páginas deverão possuir:
 
 Mobile First.
 
-Breakpoints oficiais:
-
-576px
-
-768px
-
-992px
-
-1200px
-
-1400px
+Breakpoints do design system: 520px, 820px e 980px.
 
 ---
 

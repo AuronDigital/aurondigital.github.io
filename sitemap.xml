@@ -6,14 +6,14 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://aurondigital.github.io/empresa.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://aurondigital.github.io/solucoes.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aurondigital.github.io/empresa.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aurondigital.github.io/blog.html</loc>

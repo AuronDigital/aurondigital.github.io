@@ -1,211 +1,174 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="pt-BR" data-theme="dark">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tema: escuro por padrão; aplica a escolha salva antes de desenhar a página -->
+  <script>try{var t=localStorage.getItem('auron-tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 
-    <!-- SEO -->
-    <title>Blog | Auron Digital</title>
-    <meta name="description" content="Conteúdo técnico da Auron Digital sobre Linux, PHP, Laravel, JavaScript, ESP32, automação e DevOps.">
-    <meta name="author" content="Auron Digital">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0F172A">
-    <link rel="canonical" href="https://aurondigital.github.io/blog.html">
+  <!-- SEO -->
+  <title>Blog | Auron Digital</title>
+  <meta name="description" content="Conteúdo técnico da Auron Digital sobre Linux, PHP, Laravel, JavaScript, ESP32, automação e DevOps.">
+  <link rel="canonical" href="https://aurondigital.github.io/blog.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Auron Digital">
+  <meta name="theme-color" content="#1a1b1d">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:site_name" content="Auron Digital">
-    <meta property="og:title" content="Blog | Auron Digital">
-    <meta property="og:description" content="Conteúdo técnico da Auron Digital sobre Linux, PHP, Laravel, JavaScript, ESP32, automação e DevOps.">
-    <meta property="og:url" content="https://aurondigital.github.io/blog.html">
-    <meta property="og:image" content="https://aurondigital.github.io/assets/img/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+  <!-- Compartilhamento -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Auron Digital">
+  <meta property="og:title" content="Blog | Auron Digital">
+  <meta property="og:description" content="Conteúdo técnico da Auron Digital sobre Linux, PHP, Laravel, JavaScript, ESP32, automação e DevOps.">
+  <meta property="og:url" content="https://aurondigital.github.io/blog.html">
+  <meta property="og:image" content="https://aurondigital.github.io/assets/img/og/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Auron Digital — software, infraestrutura e automação">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Blog | Auron Digital">
-    <meta name="twitter:description" content="Conteúdo técnico da Auron Digital sobre Linux, PHP, Laravel, JavaScript, ESP32, automação e DevOps.">
-    <meta name="twitter:image" content="https://aurondigital.github.io/assets/img/og-image.png">
+  <!-- Ícones -->
+  <link rel="icon" href="/assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
-    <!-- Favicon / PWA -->
-    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-    <link rel="manifest" href="manifest.json">
+  <!-- Fontes e estilos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261214.2">
+  <link rel="stylesheet" href="/assets/css/portal.css?v=20261214.2">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/reset.css">
-    <link rel="stylesheet" href="assets/css/variables.css">
-    <link rel="stylesheet" href="assets/css/typography.css">
-    <link rel="stylesheet" href="assets/css/layout.css">
-    <link rel="stylesheet" href="assets/css/components.css">
-    <link rel="stylesheet" href="assets/css/components/header.css">
-    <link rel="stylesheet" href="assets/css/components/hero.css">
-    <link rel="stylesheet" href="assets/css/components/about.css">
-    <link rel="stylesheet" href="assets/css/components/solutions.css">
-    <link rel="stylesheet" href="assets/css/components/page.css">
-    <link rel="stylesheet" href="assets/css/components/footer.css">
-    <link rel="stylesheet" href="assets/css/utilities.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
-
+  <script src="/assets/js/main.js?v=20261214.2" defer></script>
+  <script src="/assets/js/effects.js?v=20261214.2" defer></script>
 </head>
-
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <header class="header" id="header">
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="/" aria-label="Auron Digital, página inicial">
+      <span class="brand__symbol">
+        <img class="only-light" src="/assets/img/marca/auron-digital-simbolo-128.webp" alt="Símbolo da Auron Digital" width="128" height="78" fetchpriority="high">
+        <img class="only-dark" src="/assets/img/marca/auron-digital-simbolo-escuro-128.webp" alt="Símbolo da Auron Digital" width="128" height="78" fetchpriority="high">
+      </span>
+      <span class="brand__name">
+        <img class="only-light" src="/assets/img/marca/auron-digital-nome.webp" alt="Auron Digital" width="600" height="43">
+        <img class="only-dark" src="/assets/img/marca/auron-digital-nome-escuro.webp" alt="Auron Digital" width="600" height="43">
+      </span>
+    </a>
 
-        <div class="container">
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <ul>
+        <li><a href="/">Início</a></li>
+        <li><a href="/empresa.html">Empresa</a></li>
+        <li><a href="/solucoes.html">Soluções</a></li>
+        <li><a href="/blog.html" aria-current="page">Blog</a></li>
+        <li class="site-nav__contact"><a href="/contato.html">Contato</a></li>
+      </ul>
+    </nav>
 
-            <div class="header__container">
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Mudar para o tema claro" title="Mudar tema">
+      <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+    </button>
+    <a class="btn btn--gold site-header__cta" href="/contato.html">Contato</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu">
+      <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
 
-                <a href="index.html" class="header__logo" aria-label="Página inicial da Auron Digital">
+<main id="conteudo">
+  <section class="band page-hero" id="inicio" aria-labelledby="titulo-inicio">
+    <div class="wrap">
+      <span class="eyebrow">Blog</span>
+      <h1 id="titulo-inicio">Conteúdo técnico <span class="gold">direto do campo</span></h1>
+      <p class="lead">Tutoriais, guias de configuração e estudos de caso sobre desenvolvimento, infraestrutura e automação. Os primeiros artigos estão em produção.</p>
+    </div>
+  </section>
 
-                    <svg class="header__logo-icon" width="52" height="52" viewBox="0 0 100 100"
-                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <defs>
-                            <linearGradient id="auronGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#2563EB" />
-                                <stop offset="100%" stop-color="#06B6D4" />
-                            </linearGradient>
-                        </defs>
-                        <polygon points="50,8 88,88 72,88 61,64 39,64 28,88 12,88" fill="url(#auronGradient)" />
-                        <polygon points="50,28 60,50 40,50" fill="#FFFFFF" />
-                    </svg>
+  <section class="band band--soft" id="em-breve" aria-labelledby="titulo-em-breve">
+    <div class="wrap">
+      <header class="section-head">
+        <h2 id="titulo-em-breve">Próximos artigos</h2>
+      </header>
+      <div class="cards">
+        <article class="card card--soon">
+          <span class="card__tag">Linux</span>
+          <h3>Configurando um Ubuntu Server do zero</h3>
+          <p>Usuários, SSH, firewall e atualizações automáticas para um servidor pronto para produção.</p>
+        </article>
+        <article class="card card--soon">
+          <span class="card__tag">ESP32</span>
+          <h3>Lendo uma balança via RS485 com ESP32</h3>
+          <p>Do conversor RS485 ao envio do peso para um sistema web em tempo real.</p>
+        </article>
+        <article class="card card--soon">
+          <span class="card__tag">Laravel</span>
+          <h3>Boleto e Pix numa aplicação Laravel</h3>
+          <p>Como estruturar cobranças, webhooks e conciliação de recebimentos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-                    <span class="header__brand">
-                        <span class="header__title">AURON</span>
-                        <span class="header__subtitle">DIGITAL</span>
-                    </span>
+  <section class="band" id="categorias" aria-labelledby="titulo-categorias">
+    <div class="wrap">
+      <header class="section-head">
+        <h2 id="titulo-categorias">Categorias</h2>
+      </header>
+      <ul class="tech"><li>Linux</li><li>PHP</li><li>Laravel</li><li>JavaScript</li><li>ESP32</li><li>Arduino</li><li>Automação</li><li>Infraestrutura</li><li>DevOps</li><li>SEO</li></ul>
+    </div>
+  </section>
 
-                </a>
+  <section class="band band--dark cta-band" id="chamada" aria-labelledby="titulo-chamada">
+    <div class="wrap">
+      <div>
+        <h2 id="titulo-chamada">Quer ver um tema por aqui?</h2>
+        <p class="lead">Mande sua sugestão de artigo. Se for útil para mais gente, entra na pauta.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn--gold" href="/contato.html">Pedir um orçamento</a>
+        <a class="btn btn--ghost" href="https://wa.me/5598987819486" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
 
-                <nav class="header__nav" id="menu-principal" aria-label="Menu principal">
+</main>
 
-                    <ul class="header__menu">
-                        <li><a href="index.html">Início</a></li>
-                        <li><a href="empresa.html">Empresa</a></li>
-                        <li><a href="solucoes.html">Soluções</a></li>
-                        <li><a href="blog.html" class="active" aria-current="page">Blog</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="site-footer__logo" src="/assets/img/marca/auron-digital-logo-escuro-600.webp" alt="Auron Digital" width="600" height="394" loading="lazy">
+    <div class="site-footer__cols">
+      <nav aria-label="Páginas">
+        <p class="site-footer__title">Portal</p>
+        <ul>
+          <li><a href="/empresa.html">Empresa</a></li>
+          <li><a href="/solucoes.html">Soluções</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Links externos">
+        <p class="site-footer__title">Auron Digital</p>
+        <ul>
+          <li><a href="https://www.aurondigital.com.br/">aurondigital.com.br</a></li>
+          <li><a href="https://www.aurondigital.com.br/#auron-shop">Auron Shop</a></li>
+          <li><a href="https://github.com/AuronDigital">GitHub</a></li>
+          <li><a href="https://www.aurondigital.com.br/politica-de-privacidade.html">Política de privacidade</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <div class="wrap mt-m">
+    <p>© <span id="year">2026</span> Auron Digital™ · São Luís, MA · Criadora da Auron Shop™</p>
+  </div>
+</footer>
 
-                </nav>
-
-                <div class="header__actions">
-
-                    <a href="contato.html" class="btn btn-primary">Solicitar Orçamento</a>
-
-                    <button class="header__toggle" aria-label="Abrir menu" aria-controls="menu-principal"
-                        aria-expanded="false">☰</button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </header>
-
-    <main class="site-content">
-
-        <section class="page-hero">
-            <div class="container">
-                <span class="section-badge">Blog</span>
-                <h1 class="page-hero__title">Conteúdo técnico sobre desenvolvimento, infraestrutura e automação.</h1>
-                <p class="page-hero__text">Os primeiros artigos estão em produção. Em breve: tutoriais práticos, guias de configuração e estudos de caso.</p>
-            </div>
-        </section>
-
-        <section class="content-section">
-            <div class="container">
-                <span class="section-badge">Categorias</span>
-                <h2 class="content-section__title">Temas que vamos abordar</h2>
-                <ul class="tag-list">
-                    <li>Linux</li>
-                    <li>PHP</li>
-                    <li>Laravel</li>
-                    <li>JavaScript</li>
-                    <li>ESP32</li>
-                    <li>Arduino</li>
-                    <li>Automação</li>
-                    <li>Infraestrutura</li>
-                    <li>DevOps</li>
-                    <li>SEO</li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="cta">
-            <div class="container">
-                <h2 class="cta__title">Tem um projeto ou um processo para automatizar?</h2>
-                <p class="cta__text">Conte o que você precisa e retornamos com uma proposta técnica clara.</p>
-                <a href="contato.html" class="btn">Solicitar Orçamento</a>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer__grid">
-
-                <div>
-                    <a href="index.html" class="footer__brand" aria-label="Auron Digital">
-                        <svg viewBox="0 0 100 100" aria-hidden="true">
-                            <polygon points="50,8 88,88 72,88 61,64 39,64 28,88 12,88" fill="#2563EB" />
-                            <polygon points="50,28 60,50 40,50" fill="#FFFFFF" />
-                        </svg>
-                        AURON DIGITAL
-                    </a>
-                    <p class="footer__text">Desenvolvimento de software, infraestrutura Linux, automação e
-                        integração de sistemas. São Luís – MA, Brasil.</p>
-                </div>
-
-                <div>
-                    <h2 class="footer__heading">Navegação</h2>
-                    <ul class="footer__links">
-                        <li><a href="empresa.html">Empresa</a></li>
-                        <li><a href="solucoes.html">Soluções</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h2 class="footer__heading">Conecte-se</h2>
-                    <ul class="footer__links">
-                        <li><a href="https://github.com/AuronDigital" target="_blank" rel="noopener">GitHub</a></li>
-                        <li><a href="contato.html">Solicitar orçamento</a></li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="footer__bottom">
-                <span>© 2026 Auron Digital. Todos os direitos reservados.</span>
-                <span>Feito com HTML, CSS e JavaScript.</span>
-            </div>
-
-        </div>
-
-    </footer>
-
-    <script src="assets/js/components/header.js"></script>
-    <script src="assets/js/components/menu.js"></script>
-    <script src="assets/js/components/scroll.js"></script>
-    <script src="assets/js/main.js"></script>
-
+<a class="wa-float" id="wa-float" href="https://wa.me/5598987819486" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-2.2-2.2l.8-1-1-2z"/></svg>WhatsApp</a>
 </body>
-
 </html>
