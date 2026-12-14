@@ -1,72 +1,90 @@
-# Auron – Desenvolvimento Web, Landing Pages & SEO
+# Auron Digital — Site Institucional
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-4C7CFF?style=for-the-badge)
-![Stack](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JS-27F5C5?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-2563EB?style=for-the-badge)
+![Stack](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JS-06B6D4?style=for-the-badge)
+![Deploy](https://img.shields.io/badge/deploy-GitHub%20Pages-0F172A?style=for-the-badge)
 
+Código-fonte do site institucional da **Auron Digital**, empresa de desenvolvimento de software,
+infraestrutura Linux, automação e integração de sistemas, sediada em São Luís – MA.
 
-A **Auron** é um estúdio de desenvolvimento web focado em criar sites e landing pages que realmente geram resultado.
-
-Este repositório contém o código-fonte do site institucional da Auron, com:
-
-- Foco em **conversão**
-- **SEO técnico** bem estruturado
-- **Performance** e boas práticas de front-end
+🔗 **Site:** https://aurondigital.github.io
 
 ---
 
-## 🎯 Objetivo do Projeto
+## 🧱 Stack
 
-Construir a presença digital oficial da Auron, destacando:
+- **HTML5** semântico
+- **CSS3** modular (arquitetura BEM, variáveis CSS, mobile first)
+- **JavaScript Vanilla** em módulos de responsabilidade única
+- **Google Fonts** — Inter
 
-- Expertise em **desenvolvimento web**
-- Criação de **landing pages otimizadas para conversão**
-- Forte atuação em **SEO técnico**
-- Foco em **performance e boas práticas**  
-- Demonstração clara do processo, serviços e resultados
-
----
-
-## 🧱 Tecnologias usadas
-
-- **HTML5** – estrutura semântica
-- **CSS3** – design, layout responsivo e animações
-- **JavaScript Vanilla** – interações, preloader e efeitos
-- **Google Fonts (Poppins)**
-- **Font Awesome** – ícones
-
-Nenhum framework ou dependência externa foi utilizada. O site é totalmente estático e extremamente leve.
+Sem frameworks nem etapa de build: o site é 100% estático e publicado direto pelo GitHub Pages.
 
 ---
 
-## ✨ Recursos principais
+## 📄 Páginas
 
-- **Preloader animado** com logo em SVG da Auron
-- Navbar fixa com **menu mobile responsivo**
-- Seções profissionais:
-  - Hero com CTA
-  - Serviços
-  - Portfólio (placeholder para cases reais)
-  - Processo de trabalho
-  - Sobre + indicadores
-  - Resultados
-  - Contato com formulário + WhatsApp
-- **Animações de scroll** usando IntersectionObserver
-- Paleta visual moderna e consistente com a identidade da Auron
-- Código organizado e fácil de manter
+| Página | Arquivo | Status |
+|--------|---------|--------|
+| Início | `index.html` | Hero, Sobre e Soluções |
+| Empresa | `empresa.html` | Missão, visão, valores, metodologia e stack |
+| Soluções | `solucoes.html` | Desenvolvimento web, infraestrutura, automação e integrações |
+| Blog | `blog.html` | Página de categorias (artigos em produção) |
+| Contato | `contato.html` | Canais de contato |
+| 404 | `404.html` | Página de erro do GitHub Pages |
+
+---
+
+## 📁 Estrutura
+
+```text
+/
+├── assets/
+│   ├── css/
+│   │   ├── reset.css, variables.css, typography.css, layout.css
+│   │   ├── components.css, utilities.css, responsive.css
+│   │   └── components/   header, hero, about, solutions, page, footer
+│   ├── js/
+│   │   ├── main.js
+│   │   └── components/   header, menu, scroll
+│   ├── icons/            favicon e ícones do manifest
+│   └── img/              og-image
+├── docs/                 arquitetura, brand book e mapa do site
+├── *.html
+├── robots.txt
+├── sitemap.xml
+└── manifest.json
+```
+
+Os padrões de código, commits e SEO estão em [`docs/architecture.md`](docs/architecture.md).
+A identidade visual está em [`docs/brand-book.md`](docs/brand-book.md) e a navegação planejada em [`docs/site-map.md`](docs/site-map.md).
+
+---
+
+## 💻 Rodando localmente
+
+Basta abrir o `index.html` no navegador, ou servir a pasta:
+
+```bash
+python3 -m http.server 8000
+# http://localhost:8000
+```
 
 ---
 
 ## 🎨 Identidade Visual
 
-A paleta oficial da Auron:
-
 | Elemento | Cor |
-|---------|------|
-| Primária | `#4C7CFF` |
-| Secundária / Accent | `#27F5C5` |
-| Fundo escuro | `#050712` |
-| Cards | `#0B1024` |
-| Texto principal | `#F7F7FF` |
-| Texto secundário | `#A0A3C2` |
+|----------|-----|
+| Primária | `#0F172A` |
+| Azul institucional | `#2563EB` |
+| Ciano | `#06B6D4` |
+| Cinza claro | `#F8FAFC` |
 
-A logo é um **SVG geométrico estilizado** que aparece na navbar e no preloader.
+Tipografia: **Inter** (texto) e **Fira Code** (código).
+
+---
+
+## 📜 Licença
+
+Uso exclusivo da Auron Digital. Veja [LICENSE](LICENSE).
