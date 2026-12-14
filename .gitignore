@@ -4,3 +4,16 @@ Thumbs.db
 
 # Pastas de configuração de editores de código
 .vscode/
+
+# Editores / IDEs
+.idea/
+*.swp
+
+# Dependências e builds locais
+node_modules/
+dist/
+
+# Logs e variáveis de ambiente
+*.log
+.env
+.env.*
