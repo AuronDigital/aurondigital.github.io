@@ -3,6 +3,21 @@
 Todas as mudanças relevantes deste projeto são registradas aqui.
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [2.0.0] — 2026-12-14
+
+### Mudou
+- Site refeito do zero com a identidade nova: logo AD, fundo grafite e dourado da marca.
+- Conteúdo alinhado ao site oficial (www.aurondigital.com.br): serviços, Auron Shop, como trabalhamos, sobre, dúvidas e contato.
+- Contato por WhatsApp com mensagem já preenchida (o site não guarda dados nem usa cookies).
+
+### Adicionado
+- Página da Auron Shop com os recursos do sistema.
+- Imagem de compartilhamento e ícones com o logo novo.
+
+### Removido
+- Páginas Empresa, Soluções, Blog e Contato: os endereços antigos redirecionam para a seção equivalente da página inicial.
+- CSS e JavaScript em vários arquivos (agora `assets/css/site.css` e `assets/js/site.js`) e a pasta `docs/`.
+
 ## [1.1.0] — 2026-12-14
 
 ### Adicionado
